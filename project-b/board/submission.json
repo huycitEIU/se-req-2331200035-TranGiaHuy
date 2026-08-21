@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-08-21T05:13:02.760Z",
+  "groups": [
+    {
+      "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "666f5a80-4db8-460f-9bff-794df4dea7ce",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Yêu cầu đấu giá vật phẩm (Auction System)\nLý do mơ hồ: Yêu cầu chưa xác định bất kỳ quy tắc vận hành nào cho tính năng đấu giá:\n- Thời gian diễn ra phiên đấu giá kéo dài bao lâu (có đặt hạn chót cố định hay gia hạn tự động khi có giá mới)?\n- Bước giá tối thiểu (bid increment) và mức giá khởi điểm/giá sàn được thiết lập ra sao?\n- Quy trình xác định và xử lý người thắng cuộc (người thắng có bắt buộc mua không, hủy kèo thì xử lý thế nào)?",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
