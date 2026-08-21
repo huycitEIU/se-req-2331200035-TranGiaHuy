@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T06:11:17.651Z",
+  "savedAt": "2026-08-21T06:12:13.634Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -52,6 +52,16 @@
       "id": "8cd9b6ad-e67e-4aa8-a8df-641084ef8147",
       "title": "US004: Mark Items as Sold Out",
       "description": "As Kitchen Staff, I want to mark an item as Sold Out instantly, so that students cannot order depleted food.\n\nAcceptance Criteria:\n- Pass: Item status changes to \"Sold Out\" and disables ordering on mobile app within 2 seconds.\n- Fail: Item remains orderable on mobile app after staff toggles the out-of-stock switch.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "3dda10ac-d355-4428-9932-cb60026c7d51",
+      "title": "US005: Offline Mode Kitchen Display",
+      "description": "As an IT Staff / Administrator, I want KDS to operate offline, so that kitchen workflow is not interrupted by Wi-Fi drops.\n\nAcceptance Criteria:\n- Pass: KDS continues running locally for >=10 minutes offline and auto-syncs when online.\n- Fail: Application freezes, crashes, or loses queued orders during network disconnection.",
       "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
       "status": "todo",
       "type": "User Story",
