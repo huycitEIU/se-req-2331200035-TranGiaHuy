@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T05:17:58.725Z",
+  "savedAt": "2026-08-21T05:20:46.123Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -22,8 +22,8 @@
     "ambiguity1": "Yêu cầu đấu giá vật phẩm (Auction System)\nLý do mơ hồ: Yêu cầu chưa xác định bất kỳ quy tắc vận hành nào cho tính năng đấu giá:\n- Thời gian diễn ra phiên đấu giá kéo dài bao lâu (có đặt hạn chót cố định hay gia hạn tự động khi có giá mới)?\n- Bước giá tối thiểu (bid increment) và mức giá khởi điểm/giá sàn được thiết lập ra sao?\n- Quy trình xác định và xử lý người thắng cuộc (người thắng có bắt buộc mua không, hủy kèo thì xử lý thế nào)?",
     "ambiguity2": "Yêu cầu gợi ý và bắt buộc chọn \"Safe Exchange Zones\" trước khi chat\nLý do mơ hồ: Luồng người dùng (user flow) và logic hệ thống chưa được định nghĩa rõ ràng:\n- Ai là người chọn địa điểm: Người mua hay người bán?\n- Cả hai bên có cần xác nhận/đồng thuận chung một địa điểm trước khi khung chat mở ra hay chỉ cần một bên chọn?\n- Danh sách \"Safe Zones\" là danh sách cố định do admin cấu hình hay người dùng có thể tự đề xuất/tùy chỉnh địa điểm khác?",
     "conflictSolution": "Xung đột: Thu phí giao dịch vs. Quy định pháp lý về xử lý thanh toán\n- Các bên liên quan & Xung đột:\n  + Chủ tịch Hội Sinh viên (Student Union President): Muốn thu phí hoa hồng 2% trên mỗi giao dịch thành công để gây quỹ cho các hoạt động của câu lạc bộ.\n  + Phòng Pháp chế Đại học (University Legal Team): Yêu cầu ứng dụng tuyệt đối không được xử lý tiền tệ/giao dịch vì trường không phải là ngân hàng; sinh viên phải tự thanh toán trực tiếp qua tiền mặt hoặc ứng dụng ngoài (như Venmo).\nGiải pháp đề xuất (Realistic Solution):\n- Chuyển đổi mô hình thu phí: Bỏ việc thu phí phần trăm trên giao dịch thanh toán (transaction fee) và thay thế bằng các phương thức không can thiệp vào dòng tiền mua bán:\n  + Phí đăng tin nổi bật (Listing/Promotion Fee): Ứng dụng miễn phí hoàn toàn việc đăng bài và mua bán cơ bản, nhưng cho phép sinh viên trả một khoản phí cố định nhỏ (flat fee qua cổng thanh toán độc lập bên thứ ba) nếu muốn ghim bài viết lên đầu trang hoặc hiển thị huy hiệu \"gấp\".\n  + Tài trợ/Quảng cáo nội bộ: Gây quỹ thông qua các vị trí đặt banner giới thiệu sự kiện của câu lạc bộ hoặc đối tác dịch vụ sinh viên trong khuôn viên trường.\n- Quy trình thanh toán: Giữ nguyên quy định của Phòng Pháp chế: toàn bộ giao dịch mua bán món đồ diễn ra trực tiếp giữa sinh viên và sinh viên (P2P qua tiền mặt/Venmo cá nhân), ứng dụng không lưu trữ hay chuyển tiền hộ.",
-    "nfr1": "=",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security - Authentication & Access Control\nMô tả: Hệ thống phải giới hạn quyền đăng ký và sử dụng dịch vụ thông qua cơ chế xác thực email học thuật bắt buộc (tên miền .edu).\n",
+    "nfr2": "Usability - Efficiency & Integration\nMô tả: Ứng dụng phải hỗ trợ tính năng quét mã vạch (ISBN) qua camera điện thoại để tự động truy xuất và điền thông tin sách giáo khoa (tên sách, tác giả), giảm thiểu tối đa thao tác nhập liệu thủ công.",
+    "nfr3": "(Safety & Legal Compliance)\nMô tả:\nAn toàn vật lý (Physical Safety): Hệ thống phải tích hợp quy tắc logic bắt buộc chọn địa điểm giao dịch thuộc danh mục khu vực an toàn (Safe Exchange Zones) trước khi kích hoạt tính năng nhắn tin.\nTuân thủ pháp lý (Legal Compliance): Kiến trúc hệ thống không lưu trữ, thu thập hoặc xử lý dữ liệu thanh toán tài chính trực tiếp trên ứng dụng."
   }
 }
