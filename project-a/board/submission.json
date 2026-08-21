@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T05:44:52.963Z",
+  "savedAt": "2026-08-21T05:49:08.445Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -22,6 +22,16 @@
       "id": "4e1b5097-6b90-41b1-ba31-86859b532813",
       "title": "US001: Drag-and-Drop Schedule",
       "description": "User Story: As a Student, I want to drag and drop courses onto a weekly calendar to avoid schedule conflicts.\nAcceptance Criteria:\n- PASS: Drag and drop a course card into an open slot on the weekly grid.\n- FAIL: Allow placing overlapping courses without a conflict warning.\n- PASS: Removing a course updates the calendar instantly without page reload.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "cac65984-dafb-4506-a4c6-9da009435570",
+      "title": "US002: Prerequisite Validation",
+      "description": "User Story: As a Student, I want the system to block courses with missing prerequisites so that I register correctly.\nAcceptance Criteria:\n- PASS: Allow adding a course if all prerequisites are completed.\n- FAIL: Allow adding a course if prerequisites are unfulfilled without an override.\n- PASS: Display the exact missing prerequisite course names when blocked.",
       "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
       "status": "todo",
       "type": "User Story",
