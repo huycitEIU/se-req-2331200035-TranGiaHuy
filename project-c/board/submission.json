@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T06:10:21.101Z",
+  "savedAt": "2026-08-21T06:11:17.651Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -42,6 +42,16 @@
       "id": "b77d30e2-8fb2-413a-95f0-03a6d2081cf5",
       "title": "US003: Track Order Progress",
       "description": "As a Student, I want to track my meal status in real-time, so that I know exactly when to pick it up.\n\nAcceptance Criteria:\n- Pass: Update status accurately (Received -> Preparing -> Ready) and send a pickup notification.\n- Fail: Status stays stuck on \"Received\" or fails to notify user when meal is ready.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "8cd9b6ad-e67e-4aa8-a8df-641084ef8147",
+      "title": "US004: Mark Items as Sold Out",
+      "description": "As Kitchen Staff, I want to mark an item as Sold Out instantly, so that students cannot order depleted food.\n\nAcceptance Criteria:\n- Pass: Item status changes to \"Sold Out\" and disables ordering on mobile app within 2 seconds.\n- Fail: Item remains orderable on mobile app after staff toggles the out-of-stock switch.",
       "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
       "status": "todo",
       "type": "User Story",
