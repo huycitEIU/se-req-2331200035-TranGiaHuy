@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T05:50:29.878Z",
+  "savedAt": "2026-08-21T05:51:52.927Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -42,6 +42,16 @@
       "id": "4a89cfa6-be2b-49f8-8930-135a0c7956c1",
       "title": "US003: 8:00 AM Class Warning",
       "description": "User Story: As a Student, I want a warning when choosing an 8:00 AM class so that I can avoid oversleeping.\nAcceptance Criteria:\n- PASS: Show a warning banner when adding a class starting at 8:00 AM.\n- PASS: Allow the student to proceed with selection despite the warning.\n- FAIL: Trigger the 8:00 AM warning for classes starting at 8:01 AM or later.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "ae1f76ca-8aaf-4327-bc6e-b1d8cd9b892b",
+      "title": "US004: 4-Year Academic Roadmap",
+      "description": "User Story: As a Student, I want to plan courses for 4 years ahead to ensure a clear graduation pathway.\nAcceptance Criteria:\n- PASS: Provide sequential planning slots for up to 8 terms (4 years).\n- PASS: Allow adding future courses without checking live seat availability.\n- FAIL: Allow placing a prerequisite course in a term after its advanced course.",
       "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
       "status": "todo",
       "type": "User Story",
