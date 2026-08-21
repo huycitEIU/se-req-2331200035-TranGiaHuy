@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-08-21T05:04:47.638Z",
+  "groups": [
+    {
+      "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "666f5a80-4db8-460f-9bff-794df4dea7ce",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "- Yêu cầu: \"The system needs to stop them from even asking.\" (Ghi chú số 1)\n- Lý do mơ hồ: Không xác định rõ cơ chế kỹ thuật và luồng trải nghiệm (UI/UX) để \"ngăn chặn\". Hệ thống sẽ ẩn hoàn toàn các môn chưa đủ điều kiện tiên quyết, làm mờ (disable) và hiển thị tooltip giải thích, hay vẫn cho chọn nhưng chặn khi nhấn lưu/đăng ký kèm thông báo lỗi? Yêu cầu chưa làm rõ điều kiện kích hoạt và hành vi cụ thể của hệ thống khi sinh viên cố gắng chọn môn học chưa đạt tiên quyết.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
