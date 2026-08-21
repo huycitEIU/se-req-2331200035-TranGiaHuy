@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T05:59:15.022Z",
+  "savedAt": "2026-08-21T06:00:10.372Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -32,6 +32,16 @@
       "id": "1b2f4683-2028-4832-ab53-2ad2db866aa7",
       "title": "US002: Scan Barcode to List Books",
       "description": "As a Student, I want to scan textbook barcodes with my phone camera, so that I can list items quickly without typing.\n\nAcceptance Criteria:\n- Pass: Scanning a valid ISBN auto-populates Title and Author in <3s.\n- Fail: Display error and allow manual input if the barcode is invalid or data is not found.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "f1dd8f8e-cafc-4a47-9eac-01e460d88ca3",
+      "title": "US003: Mandatory Safe Exchange Zone for Chat",
+      "description": "As a Student, I want to pick a Safe Exchange Zone before chatting, so that I ensure physical safety during meetups.\n\nAcceptance Criteria:\n- Pass: Unlock chat messaging immediately after selecting a valid Safe Zone from the list.\n- Fail: Keep the chat button disabled if no Safe Zone is selected.",
       "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
       "status": "todo",
       "type": "User Story",
