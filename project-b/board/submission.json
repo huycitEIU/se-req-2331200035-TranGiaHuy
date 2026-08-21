@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T06:02:18.804Z",
+  "savedAt": "2026-08-21T06:04:29.971Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -65,6 +65,36 @@
       "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "64ea4b06-93fa-476a-af75-dc03e0a55c99",
+      "title": "NFR Epic 1: Security - Authentication & Access Control\nMô tả: Hệ thống phải giới h",
+      "description": "Security - Authentication & Access Control\nMô tả: Hệ thống phải giới hạn quyền đăng ký và sử dụng dịch vụ thông qua cơ chế xác thực email học thuật bắt buộc (tên miền .edu).",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "1794497f-6dd4-4322-9c92-4def6117e715",
+      "title": "NFR Epic 2: Usability - Efficiency & Integration\nMô tả: Ứng dụng phải hỗ trợ tính ",
+      "description": "Usability - Efficiency & Integration\nMô tả: Ứng dụng phải hỗ trợ tính năng quét mã vạch (ISBN) qua camera điện thoại để tự động truy xuất và điền thông tin sách giáo khoa (tên sách, tác giả), giảm thiểu tối đa thao tác nhập liệu thủ công.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "19718e30-c36a-4a62-9c9f-fbd725bbd44b",
+      "title": "NFR Epic 3: (Safety & Legal Compliance)\nMô tả:\nAn toàn vật lý (Physical Safety): H",
+      "description": "(Safety & Legal Compliance)\nMô tả:\nAn toàn vật lý (Physical Safety): Hệ thống phải tích hợp quy tắc logic bắt buộc chọn địa điểm giao dịch thuộc danh mục khu vực an toàn (Safe Exchange Zones) trước khi kích hoạt tính năng nhắn tin.\nTuân thủ pháp lý (Legal Compliance): Kiến trúc hệ thống không lưu trữ, thu thập hoặc xử lý dữ liệu thanh toán tài chính trực tiếp trên ứng dụng.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
