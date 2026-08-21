@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T05:08:40.486Z",
+  "savedAt": "2026-08-21T05:44:52.963Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "4e1b5097-6b90-41b1-ba31-86859b532813",
+      "title": "US001: Drag-and-Drop Schedule",
+      "description": "User Story: As a Student, I want to drag and drop courses onto a weekly calendar to avoid schedule conflicts.\nAcceptance Criteria:\n- PASS: Drag and drop a course card into an open slot on the weekly grid.\n- FAIL: Allow placing overlapping courses without a conflict warning.\n- PASS: Removing a course updates the calendar instantly without page reload.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "- Yêu cầu: \"The system needs to stop them from even asking.\" (Ghi chú số 1)\n- Lý do mơ hồ: Không xác định rõ cơ chế kỹ thuật và luồng trải nghiệm (UI/UX) để \"ngăn chặn\". Hệ thống sẽ ẩn hoàn toàn các môn chưa đủ điều kiện tiên quyết, làm mờ (disable) và hiển thị tooltip giải thích, hay vẫn cho chọn nhưng chặn khi nhấn lưu/đăng ký kèm thông báo lỗi? Yêu cầu chưa làm rõ điều kiện kích hoạt và hành vi cụ thể của hệ thống khi sinh viên cố gắng chọn môn học chưa đạt tiên quyết.",
     "ambiguity2": "- Yêu cầu: \"I want the app to warn me if I am choosing a class that starts at 8:00 AM...\" (Ghi chú số 2)\n- Lý do mơ hồ: Chưa định nghĩa rõ đây là quy tắc cứng (hard-coded cho toàn bộ hệ thống lúc 8:00 AM) hay là cấu hình cá nhân hóa (soft preference do từng sinh viên tự thiết lập khung giờ muốn cảnh báo). Ngoài ra, hình thức \"cảnh báo\" (warning banner, pop-up xác nhận, hay thông báo đẩy) và mức độ chặn (chỉ nhắc nhở rồi cho phép tiếp tục hay yêu cầu xác nhận thêm) chưa được quy định cụ thể.",
