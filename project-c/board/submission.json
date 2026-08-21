@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T05:28:23.218Z",
+  "savedAt": "2026-08-21T06:08:17.486Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "af37dfc8-b930-4f6b-9c57-52dcdeb84a30",
+      "title": "US001: Filter Allergen Ingredients",
+      "description": "As a Student with allergies, I want to filter the menu by allergens, so that I can safely order food without health risks.\n\nAcceptance Criteria:\n- Pass: Hide all items containing selected allergens (e.g., Peanuts) from the menu immediately.\n- Fail: Display allergen items when filtered or fail to show \"No matching meals\" when 0 items remain.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Yêu cầu: Gửi thông báo đẩy kèm ưu đãi (Phòng Marketing)\nLý do mơ hồ: Yêu cầu chỉ nêu \"gửi thông báo đẩy... giảm giá món ăn trong ngày\", nhưng thiếu toàn bộ logic nghiệp vụ: Đối tượng nhận là ai (tất cả sinh viên, chỉ người dùng đang mở app, hay nhóm mục tiêu)? Cấu trúc giảm giá ra sao (giảm theo % hay số tiền cố định, mã voucher hay áp dụng tự động)? Giới hạn số lượng ưu đãi thế nào nếu món ăn đó bị hết hàng sớm?",
     "ambiguity2": "Yêu cầu 2: Cơ chế hoạt động ngoại tuyến và đồng bộ của màn hình bếp (Đội ngũ IT)\nLý do mơ hồ: Ghi nhận yêu cầu \"hoạt động offline ít nhất 10 phút và đồng bộ khi có mạng\", nhưng chưa định nghĩa quy tắc xử lý xung đột dữ liệu: Các đơn hàng sinh viên đặt online qua đám mây trong 10 phút bếp mất mạng sẽ được xếp hàng và thông báo lại cho sinh viên thế nào? Nếu đầu bếp đánh dấu \"Hết hàng\" khi đang offline thì hệ thống bên ngoài sẽ chặn hay vẫn cho đặt?",
