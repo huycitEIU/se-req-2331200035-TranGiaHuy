@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T05:05:40.903Z",
+  "savedAt": "2026-08-21T05:07:03.503Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "- Yêu cầu: \"The system needs to stop them from even asking.\" (Ghi chú số 1)\n- Lý do mơ hồ: Không xác định rõ cơ chế kỹ thuật và luồng trải nghiệm (UI/UX) để \"ngăn chặn\". Hệ thống sẽ ẩn hoàn toàn các môn chưa đủ điều kiện tiên quyết, làm mờ (disable) và hiển thị tooltip giải thích, hay vẫn cho chọn nhưng chặn khi nhấn lưu/đăng ký kèm thông báo lỗi? Yêu cầu chưa làm rõ điều kiện kích hoạt và hành vi cụ thể của hệ thống khi sinh viên cố gắng chọn môn học chưa đạt tiên quyết.",
     "ambiguity2": "- Yêu cầu: \"I want the app to warn me if I am choosing a class that starts at 8:00 AM...\" (Ghi chú số 2)\n- Lý do mơ hồ: Chưa định nghĩa rõ đây là quy tắc cứng (hard-coded cho toàn bộ hệ thống lúc 8:00 AM) hay là cấu hình cá nhân hóa (soft preference do từng sinh viên tự thiết lập khung giờ muốn cảnh báo). Ngoài ra, hình thức \"cảnh báo\" (warning banner, pop-up xác nhận, hay thông báo đẩy) và mức độ chặn (chỉ nhắc nhở rồi cho phép tiếp tục hay yêu cầu xác nhận thêm) chưa được quy định cụ thể.",
-    "conflictSolution": "",
+    "conflictSolution": "Xung đột:\n- Bên liên quan: Registrar (Phòng Đào tạo) vs. Head of Advising (Trưởng bộ phận Cố vấn).\n- Nội dung mâu thuẫn:\n  + Registrar: Yêu cầu hệ thống chặn không cho thêm môn học vào lộ trình nếu lớp đã đầy chỗ dựa trên dữ liệu trực tiếp (live database).\n  + Head of Advising: Yêu cầu sinh viên có thể lập kế hoạch lộ trình học tập dài hạn (4 năm), trong khi các học kỳ tương lai chưa thể xác định được số lượng chỗ hoặc tình trạng mở lớp thực tế.\n\nGiải pháp đề xuất: Tách biệt hai chế độ \"Lập kế hoạch dài hạn\" và \"Đăng ký môn học thực tế\"\n- Chế độ Lập kế hoạch (Long-term Degree Planning / Roadmap): Cho phép sinh viên tự do xếp lộ trình môn học cho toàn bộ 4 năm dựa trên cây môn học tiên quyết (prerequisites) và chương trình đào tạo, không kiểm tra tình trạng chỗ trống (slot availability).\n- Chế độ Đăng ký học kỳ hiện tại (Active Term Registration / Schedule Builder): Chỉ kích hoạt kiểm tra thời gian thực (live capacity check) đối với học kỳ chuẩn bị mở đăng ký. Nếu lớp đã đầy, hệ thống sẽ cảnh báo/chặn đăng ký lớp đó và đề xuất các lớp/khung giờ khác hoặc đưa vào danh sách chờ (waitlist).",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
