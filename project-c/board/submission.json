@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T06:09:18.535Z",
+  "savedAt": "2026-08-21T06:10:21.101Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -32,6 +32,16 @@
       "id": "ffa0ec53-9430-4b23-93b6-80a44a78ab16",
       "title": "US002: Pre-order Food on Mobile",
       "description": "As a Student, I want to pre-order food on my phone before arriving, so that I can skip the 20-minute cafeteria line.\n\nAcceptance Criteria:\n- Pass: Successfully submit order, complete payment, and generate a pickup ticket number.\n- Fail: Fail to submit order or display checkout error when valid cart items are present.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b77d30e2-8fb2-413a-95f0-03a6d2081cf5",
+      "title": "US003: Track Order Progress",
+      "description": "As a Student, I want to track my meal status in real-time, so that I know exactly when to pick it up.\n\nAcceptance Criteria:\n- Pass: Update status accurately (Received -> Preparing -> Ready) and send a pickup notification.\n- Fail: Status stays stuck on \"Received\" or fails to notify user when meal is ready.",
       "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
       "status": "todo",
       "type": "User Story",
