@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-21T05:51:52.927Z",
+  "savedAt": "2026-08-21T05:53:26.243Z",
   "groups": [
     {
       "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
@@ -52,6 +52,16 @@
       "id": "ae1f76ca-8aaf-4327-bc6e-b1d8cd9b892b",
       "title": "US004: 4-Year Academic Roadmap",
       "description": "User Story: As a Student, I want to plan courses for 4 years ahead to ensure a clear graduation pathway.\nAcceptance Criteria:\n- PASS: Provide sequential planning slots for up to 8 terms (4 years).\n- PASS: Allow adding future courses without checking live seat availability.\n- FAIL: Allow placing a prerequisite course in a term after its advanced course.",
+      "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "1a7e840b-ce70-4cc5-8d14-c9560e54e046",
+      "title": "US005: Manual Override & Audit Log",
+      "description": "User Story: As Staff/Advisor, I want to override prerequisites and log it to handle edge cases securely.\nAcceptance Criteria:\n- PASS: Authorized advisors see the Override button and must input a reason.\n- FAIL: Allow students or unauthorized roles to access the override feature.\n- PASS: Create an audit log with: Timestamp, Advisor ID, Student ID, Course, Reason.",
       "groupId": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
       "status": "todo",
       "type": "User Story",
