@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-08-21T05:23:38.287Z",
+  "groups": [
+    {
+      "id": "41b9979d-c861-427e-9d6f-42b7dddc90ae",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "86b749d8-3b8f-467a-8f67-ba3dd750478f",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "666f5a80-4db8-460f-9bff-794df4dea7ce",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Yêu cầu: Gửi thông báo đẩy kèm ưu đãi (Phòng Marketing)\nLý do mơ hồ: Yêu cầu chỉ nêu \"gửi thông báo đẩy... giảm giá món ăn trong ngày\", nhưng thiếu toàn bộ logic nghiệp vụ: Đối tượng nhận là ai (tất cả sinh viên, chỉ người dùng đang mở app, hay nhóm mục tiêu)? Cấu trúc giảm giá ra sao (giảm theo % hay số tiền cố định, mã voucher hay áp dụng tự động)? Giới hạn số lượng ưu đãi thế nào nếu món ăn đó bị hết hàng sớm?",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
